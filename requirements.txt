@@ -1,0 +1,14 @@
+openpyxl>=3.1.2
+rich>=13.7.0
+python-dateutil>=2.8.2
+
+# Optional fuer den Live-Modus mit echter Mail + Google Calendar:
+google-api-python-client>=2.120.0
+google-auth-oauthlib>=1.2.0
+google-auth-httplib2>=0.2.0
+
+# Fuer die Online-Terminbuchung:
+flask>=3.0.0
+
+# Fuer die KI-Integration (optional):
+openai>=1.30.0
